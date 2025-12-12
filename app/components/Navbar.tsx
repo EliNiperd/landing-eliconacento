@@ -28,7 +28,7 @@ export default function Navbar() {
             </Link>
           ))}
         </div>
-        {/* Mobile menu button would go here */}
+        {/* Mobile menu button would go here   */}
       </div>
     </nav>
   );
